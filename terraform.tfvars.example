@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and set real values
+region = "ap-south-1"
+allowed_ssh_cidr = "YOUR_IP/32"
+app_instance_type = "t3.micro"
+app_desired_capacity = 1
+# Set a secure DB password below
+# db_password = "your-strong-db-password"
